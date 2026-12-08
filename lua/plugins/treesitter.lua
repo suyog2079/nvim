@@ -11,7 +11,7 @@ return {
 			configs.setup({
 				ensure_installed = {
 					"markdown", "javascript", "typescript", "python", "cpp",
-					"fortran", "c", "lua", "vim", "vimdoc", "query"
+					"fortran", "c", "lua", "vim", "vimdoc", "query", "verilog"
 				},
 
 				sync_install = false,
